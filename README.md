@@ -6,4 +6,4 @@ This report documents a PCB design for a DC–DC boost converter, which raises t
 
 The upload contains the report only. Editable KiCad files and Gerbers are not included.
 
-[Compare with the buck converter design](https://github.com/vaishnavikm12/pcb-buck-converter-)
+[Compare with the buck converter design](https://github.com/vaishnavikm12/kicad-buck-converter-pcb)
